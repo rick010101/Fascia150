@@ -1,0 +1,24 @@
+FASCIA 150 - come usarla
+
+1) PUBBLICARLA (necessario per usare il GPS sul telefono: serve HTTPS)
+   Carica index.html, manifest.webmanifest e sw.js nella stessa cartella di un hosting HTTPS,
+   per esempio GitHub Pages (repository > Settings > Pages) o Netlify (caricamento manuale della cartella).
+   Poi apri l'indirizzo sul telefono e scegli "Aggiungi a schermata Home".
+   Aprendo il file direttamente dal disco, le mappe stradali possono essere bloccate e il GPS non è affidabile.
+
+2) PIANIFICARE
+   Cerca il luogo > centra la mappa > "Analizza questa zona" > tocca il punto di decollo >
+   imposta il raggio di volo > controlla col satellite > aggiungi gli ostacoli mancanti >
+   importa le zone da d-flight > "Salva piano".
+
+3) SUL CAMPO
+   Attiva il GPS. La scheda mostra la distanza dalla TUA posizione, non da quella del drone.
+   Il piano salvato conserva aree e fasce anche senza rete; lo sfondo cartografico richiede la rete.
+   L'app va aperta almeno una volta online e non garantisce il pieno funzionamento offline.
+
+LIMITI
+ - I dati OpenStreetMap possono avere edifici o aree mancanti o non aggiornati.
+ - Le persone non sono rilevate.
+ - Delle zone d-flight non vengono valutati orari, validità né NOTAM.
+ - I server gratuiti di dati, ricerca e mappe hanno limiti d'uso: per distribuire l'app a molti
+   utenti servono servizi propri o a pagamento (anche per le immagini satellitari, secondo i termini Esri).
